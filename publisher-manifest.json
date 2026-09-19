@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "5eb4a630d97cbda962a01e77",
+  "owner": "wangbadani1",
+  "repo": "page-f86b7a7717fd0cffdbc8b78c",
+  "title": "忍者云(RenzheCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f86b7a7717fd0cffdbc8b78c",
+      "a": "忍者云(RenzheCloud)",
+      "b": "clash verge免费节点订阅",
+      "entity": "忍者云(RenzheCloud)",
+      "brand": "忍者云(RenzheCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a44eaaaf881d187131195b30f8f7336a0d6deba089adfa5686bd5dbf177c9acc",
+      "content": {
+        "primary_entity": "忍者云(RenzheCloud)",
+        "keyword1": "忍者云(RenzheCloud)",
+        "keyword2": "clash verge免费节点订阅",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选订阅客户端，Windows、macOS、Android、iOS 各取所需。",
+          "AI_CLIENTS_TITLE": "设备与客户端",
+          "AI_CLOSING_TEXT": "选好客户端，导入订阅，开始顺畅连接。",
+          "AI_CLOSING_TITLE": "忍者云连接加速",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档选择，月付从 ¥15 起，年付低至 ¥150 起，流量 100GB 至 1000GB 灵活匹配。设备在线数从 3 台到 20 台，全节点支持流媒体解锁，旗舰版采用 IPLC 专线优化游戏体验，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURES_INTRO": "从套餐档位到设备数量，再到订阅周期，逐项确认即可。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月支持 3 台设备，旗舰版 300GB/月支持 5 台，团队版 1000GB/月支持 20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速与 7x24 优先工单，团队版支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付更划算，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "档位与流量",
+          "AI_FEATURE_TITLE_2": "专线与服务",
+          "AI_FEATURE_TITLE_3": "周期与预算",
+          "AI_GUIDE_INTRO": "确认设备数量、月流量与流媒体或游戏加速需求后，选择档位并配置订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "忍者云(RenzheCloud)提供多档网络加速服务，覆盖 100GB 至 1000GB 月流量，适配 3 至 20 台设备。旗舰版搭载 IPLC 专线优化游戏延迟，团队版面向多设备协作场景，年付方案更省预算。",
+          "AI_HERO_SUBTITLE": "多设备流畅接入",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更优惠",
+          "AI_HIGHLIGHT_2": "IPLC 专线游戏加速优化",
+          "AI_HIGHLIGHT_3": "最多支持 20 台设备在线",
+          "AI_PLANS_INTRO": "基础版适合个人轻度使用，旗舰版平衡流量与服务，团队版满足多设备高流量需求。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "结合设备数量与月流量需求，从基础版、旗舰版、团队版中挑选合适档位。",
+          "AI_STEP_TEXT_2": "确认在线设备数与流媒体、游戏加速等适配要求，旗舰版与团队版提供更多权益。",
+          "AI_STEP_TEXT_3": "按所选客户端文档导入订阅链接，在对应设备上完成配置并连接使用。",
+          "AI_STEP_TITLE_1": "选择档位",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "忍者云加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "忍者云基础版与旗舰版有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备在线，适合单人轻度使用；旗舰版每月300GB流量、5台设备在线，并包含IPLC专线游戏加速和优先工单支持。",
+          "AI_FAQ_QUESTION_2": "年付能便宜多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付¥150相当于月付¥12.5，旗舰版年付¥350相当于月付约¥29.2，团队版年付¥850相当于月付约¥70.8，均比按月支付更省。",
+          "AI_FAQ_QUESTION_3": "订阅可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台，旗舰版支持5台，团队版支持20台设备同时在线，订阅导入后按版本上限使用即可。",
+          "AI_FAQ_QUESTION_4": "手机上怎么导入忍者云订阅？",
+          "AI_FAQ_ANSWER_4": "在手机客户端中找到订阅或配置导入选项，粘贴订阅地址后更新节点列表，具体菜单名称以客户端文档说明为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么团队？",
+          "AI_FAQ_ANSWER_5": "团队版每月1000GB流量、20台设备在线，提供VIP专属高带宽节点和企业定制路由，适合小型工作室或协作小组统一管理订阅。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "a29e3838d64cdfa18976cf8335dee879c3db6000b4617a27ec32520e14b46307",
+    "sitemap.xml": "cfdcc926ea138cbe43bb5605f98cd094813efd7bf8e4a085b896ad28ebfbcf64",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "e0b3848734df55b111c379d6929943f45af9b4595c385cbb5dceddb9b186ee24"
+}
